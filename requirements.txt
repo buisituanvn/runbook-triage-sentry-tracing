@@ -1,0 +1,4 @@
+# Optional: install sentry-sdk if you prefer official SDK transport.
+# The project also includes a zero-dependency native Sentry Envelope v7
+# exporter (src/sentry_tracer.py) that works with Python 3.11+ stdlib alone.
+# sentry-sdk>=2.20.0
